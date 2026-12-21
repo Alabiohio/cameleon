@@ -1,5 +1,13 @@
 # Furcifer
 
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+
 Furcifer is an interactive, scroll-driven visual study of a panther chameleon (*Furcifer pardalis*). It combines a full-screen WebGL scene with an editorial, five-chapter story: scroll to travel around the chameleon, explore its changing colors, and interact directly with its head, eyes, body, and tail.
 
 The experience is designed for both desktop and touch-screen browsers. It is built with React, TypeScript, Three.js, React Three Fiber, and Vite.
