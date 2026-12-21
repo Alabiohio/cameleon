@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0b110f;
+    color: #f4f3ee;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: radial-gradient(circle at 60% 35%, #16241f 0%, #0d1512 52%, #070b09 100%);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+
+.touch-ripple {
+  position: fixed;
+  pointer-events: none;
+  border-radius: 9999px;
+  transform: translate(-50%, -50%) scale(0.2);
+  opacity: 0;
+  animation: touchRippleAnim 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes touchRippleAnim {
+  0% {
+    transform: translate(-50%, -50%) scale(0.22);
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.15);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .touch-ripple {
+    animation-duration: 240ms;
+  }
+}

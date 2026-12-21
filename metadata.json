@@ -1,0 +1,6 @@
+{
+  "name": "Furcifer",
+  "description": "An interactive 3D study of a Panther Chameleon featuring scroll-driven kinematics, organic scale shaders, and direct touch and pointer responsiveness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
