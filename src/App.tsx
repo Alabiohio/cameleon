@@ -335,7 +335,16 @@ export default function App() {
         })}
          <footer className="mx-auto mt-20 flex text-[14px] w-full max-w-[1440px] flex-col items-center justify-between gap-4 pt-10 text-[#98a696] sm:flex-row px-10 pb-10">
             <p>
-              &copy; 2026 OHEO LTD. All rights reserved <span aria-hidden="true">·</span> RC 10052491
+              &copy; 2026{' '}
+              <a
+                href="https://oheo.site"
+                target="_blank"
+                rel="noreferrer"
+                className="pointer-events-auto transition-colors underline hover:text-[#f4f3ee] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#38d9c4]"
+              >
+                OHEO LTD
+              </a>
+              . All rights reserved <span aria-hidden="true">·</span> RC 10052491
             </p>   
           </footer>
       </main>
